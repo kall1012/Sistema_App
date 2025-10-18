@@ -1,0 +1,7 @@
+{
+  "name": "Sistema de Gestão de Condomínio",
+  "description": "Um aplicativo completo para administração de condomínios com perfis de acesso para moradores, síndicos e porteiros, permitindo a gestão de reservas, visitantes e comunicados.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
